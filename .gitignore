@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+vidpack_out/
+vp/
+watched/
